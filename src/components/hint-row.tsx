@@ -4,7 +4,21 @@ import { View, StyleSheet } from 'react-native';
 import { ThemedText } from './themed-text';
 import { ThemedView } from './themed-view';
 
-import { Spacing } from '@/constants/theme';
+import { useTheme, type SpacingTokens } from '@/theme';
+
+function makeStyles(spacing: SpacingTokens) {
+  return StyleSheet.create({
+    stepRow: {
+      flexDirection: 'row',
+      justifyContent: 'space-between',
+    },
+    codeSnippet: {
+      borderRadius: spacing.sm,
+      paddingVertical: spacing.xs / 2,
+      paddingHorizontal: spacing.sm,
+    },
+  });
+}
 
 type HintRowProps = {
   title?: string;
@@ -12,24 +26,15 @@ type HintRowProps = {
 };
 
 export function HintRow({ title = 'Try editing', hint = 'app/index.tsx' }: HintRowProps) {
+  const tokens = useTheme();
+  const styles = makeStyles(tokens.spacing);
+
   return (
     <View style={styles.stepRow}>
       <ThemedText type="small">{title}</ThemedText>
-      <ThemedView type="backgroundSelected" style={styles.codeSnippet}>
+      <ThemedView type="surfaceElevated" style={styles.codeSnippet}>
         <ThemedText themeColor="textSecondary">{hint}</ThemedText>
       </ThemedView>
     </View>
   );
 }
-
-const styles = StyleSheet.create({
-  stepRow: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-  },
-  codeSnippet: {
-    borderRadius: Spacing.two,
-    paddingVertical: Spacing.half,
-    paddingHorizontal: Spacing.two,
-  },
-});

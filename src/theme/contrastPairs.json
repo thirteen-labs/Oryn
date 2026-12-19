@@ -1,0 +1,14 @@
+[
+  { "foreground": "textPrimary", "background": "background", "minRatio": 4.5, "textSize": "normal" },
+  { "foreground": "textSecondary", "background": "background", "minRatio": 4.5, "textSize": "normal" },
+  { "foreground": "textPrimary", "background": "surface", "minRatio": 4.5, "textSize": "normal" },
+  { "foreground": "textSecondary", "background": "surface", "minRatio": 4.5, "textSize": "normal" },
+  { "foreground": "textPrimary", "background": "surfaceElevated", "minRatio": 4.5, "textSize": "normal" },
+  { "foreground": "onAccent", "background": "accent", "minRatio": 4.5, "textSize": "normal" },
+  { "foreground": "onAccent", "background": "accentStrong", "minRatio": 4.5, "textSize": "normal" },
+  { "foreground": "textPrimary", "background": "accent", "minRatio": 3, "textSize": "large" },
+  { "foreground": "danger", "background": "surface", "minRatio": 4.5, "textSize": "normal" },
+  { "foreground": "success", "background": "surface", "minRatio": 4.5, "textSize": "normal" },
+  { "foreground": "disabled", "background": "surface", "minRatio": 3, "textSize": "ui" },
+  { "foreground": "border", "background": "surface", "minRatio": 3, "textSize": "ui" }
+]

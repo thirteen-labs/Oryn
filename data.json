@@ -1,0 +1,790 @@
+{
+  "version": "1.0.0",
+  "contentVersion": "2026-12-18",
+  "calculationVersion": 1,
+  "canonicalEnergyDefinitions": [
+    {
+      "value": 1,
+      "title": "BEGIN",
+      "keyword": "Initiation & new beginnings",
+      "meaning": "Start something. Launch an idea, make the first move, initiate a project or take action on something you've been postponing.",
+      "activities": [
+        "Start a new project",
+        "Make the first move",
+        "Launch an idea",
+        "Take action on something postponed"
+      ],
+      "cautions": [
+        "Rushing without preparation",
+        "Starting too many things at once",
+        "Impulsive decisions without follow-through"
+      ],
+      "guidance": "Initiate with intention. The first step sets the tone for everything that follows.",
+      "affirmations": [
+        "I have the courage to begin.",
+        "My first steps create momentum.",
+        "I trust my ability to start."
+      ],
+      "dailyDirection": "Start something you've been thinking about.",
+      "rootNumber": 1
+    },
+    {
+      "value": 2,
+      "title": "CONNECT",
+      "keyword": "Relationships, peace & cooperation",
+      "meaning": "Build connections, nurture relationships, resolve disagreements, seek peace and strengthen partnerships.",
+      "activities": [
+        "Reach out to someone",
+        "Mend a relationship",
+        "Listen actively",
+        "Collaborate on a shared goal"
+      ],
+      "cautions": [
+        "Avoiding necessary conflict",
+        "Over-accommodating others",
+        "Losing your own boundaries"
+      ],
+      "guidance": "Connection requires both giving and receiving. True peace comes from honest communication.",
+      "affirmations": [
+        "I nurture meaningful connections.",
+        "I communicate with clarity and kindness.",
+        "My relationships are a source of strength."
+      ],
+      "dailyDirection": "Reach out, connect and restore harmony.",
+      "rootNumber": 2
+    },
+    {
+      "value": 3,
+      "title": "EXPRESS",
+      "keyword": "Communication, parties & enjoyment",
+      "meaning": "Communicate, socialize, entertain, attend gatherings, express yourself and enjoy life.",
+      "activities": [
+        "Share your thoughts openly",
+        "Attend a social gathering",
+        "Creative expression",
+        "Laugh and play"
+      ],
+      "cautions": [
+        "Superficial chatter over depth",
+        "Overextending socially",
+        "Scattered focus"
+      ],
+      "guidance": "Expression is a gift. Share your authentic voice and let joy in.",
+      "affirmations": [
+        "My voice matters and is heard.",
+        "I express myself freely and joyfully.",
+        "Creativity flows through me."
+      ],
+      "dailyDirection": "Talk, socialize, express yourself and have fun.",
+      "rootNumber": 3
+    },
+    {
+      "value": 4,
+      "title": "WORK",
+      "keyword": "Discipline, effort & productivity",
+      "meaning": "Put in the work. Focus on responsibilities, practical tasks, discipline, organization and building solid foundations.",
+      "activities": [
+        "Organize your space",
+        "Complete pending tasks",
+        "Create a system or routine",
+        "Focus on long-term foundations"
+      ],
+      "cautions": [
+        "Rigidity and inflexibility",
+        "Workaholic tendencies",
+        "Neglecting rest and relationships"
+      ],
+      "guidance": "Steady effort builds what lasts. Structure creates freedom.",
+      "affirmations": [
+        "My consistent effort creates results.",
+        "I build solid foundations for my future.",
+        "Discipline is an act of self-respect."
+      ],
+      "dailyDirection": "Put your head down and get things done.",
+      "rootNumber": 4
+    },
+    {
+      "value": 5,
+      "title": "CHANGE",
+      "keyword": "Travel, sexuality & transformation",
+      "meaning": "Explore, travel, experience change, embrace spontaneity, physical attraction and new experiences.",
+      "activities": [
+        "Travel or explore locally",
+        "Try something completely new",
+        "Break a routine",
+        "Embrace spontaneity"
+      ],
+      "cautions": [
+        "Impulsiveness without awareness",
+        "Restlessness as escape",
+        "Unnecessary risks"
+      ],
+      "guidance": "Welcome new experiences while remaining mindful of your decisions. Change is a doorway, not a destination.",
+      "affirmations": [
+        "I welcome positive change.",
+        "I remain open to new experiences.",
+        "I adapt with grace and curiosity."
+      ],
+      "dailyDirection": "Break routine and welcome new experiences.",
+      "rootNumber": 5
+    },
+    {
+      "value": 6,
+      "title": "NURTURE",
+      "keyword": "Home, family & responsibility",
+      "meaning": "Focus on family, home, loved ones, domestic responsibilities, care and emotional stability.",
+      "activities": [
+        "Spend quality time with family",
+        "Care for your living space",
+        "Support a loved one",
+        "Create domestic harmony"
+      ],
+      "cautions": [
+        "Over-responsibility for others",
+        "Neglecting self-care",
+        "Control disguised as care"
+      ],
+      "guidance": "Nurturing others starts with nurturing yourself. Home is where love is practiced daily.",
+      "affirmations": [
+        "I create a loving home.",
+        "My care strengthens those around me.",
+        "I balance giving and receiving."
+      ],
+      "dailyDirection": "Give attention to your home and loved ones.",
+      "rootNumber": 6
+    },
+    {
+      "value": 7,
+      "title": "LEARN",
+      "keyword": "Knowledge, reflection & mental activity",
+      "meaning": "A mind-focused day. Study, research, read, analyze, reflect and develop your understanding. Prioritize mental activity over strenuous physical exercise.",
+      "activities": [
+        "Read a book or article",
+        "Research a topic deeply",
+        "Meditate or journal",
+        "Learn a new skill"
+      ],
+      "cautions": [
+        "Analysis paralysis",
+        "Intellectualizing emotions",
+        "Isolation in the name of focus"
+      ],
+      "guidance": "Your mind is a powerful instrument. Feed it well and let understanding deepen.",
+      "affirmations": [
+        "My mind is clear and receptive.",
+        "I grow through understanding.",
+        "Insight comes when I create space for it."
+      ],
+      "dailyDirection": "Feed your mind. Study, read and think deeply.",
+      "rootNumber": 7
+    },
+    {
+      "value": 8,
+      "title": "PROSPER",
+      "keyword": "Money, business & material focus",
+      "meaning": "Concentrate on money, business, financial decisions, resources, career ambitions and material progress.",
+      "activities": [
+        "Review your finances",
+        "Make a budget or investment plan",
+        "Advance a career goal",
+        "Negotiate or close a deal"
+      ],
+      "cautions": [
+        "Materialism over meaning",
+        "Short-term gain at long-term cost",
+        "Equating worth with wealth"
+      ],
+      "guidance": "Money is energy in motion. Direct it consciously toward what you're building.",
+      "affirmations": [
+        "I make wise financial decisions.",
+        "Abundance flows through right action.",
+        "My resources serve my purpose."
+      ],
+      "dailyDirection": "Review your finances and focus on material goals.",
+      "rootNumber": 8
+    },
+    {
+      "value": 9,
+      "title": "COMPLETE",
+      "keyword": "Endings, closure & completion",
+      "meaning": "Finish something, close outstanding matters, settle unfinished business, release what has run its course and prepare for a new cycle.",
+      "activities": [
+        "Complete a lingering project",
+        "Let go of what's finished",
+        "Say goodbye consciously",
+        "Clear physical or mental space"
+      ],
+      "cautions": [
+        "Avoiding necessary endings",
+        "Rushing closure before it's ready",
+        "Regret over what's released"
+      ],
+      "guidance": "Endings are beginnings in disguise. Release with gratitude for what was.",
+      "affirmations": [
+        "I complete what I begin.",
+        "I release with grace and gratitude.",
+        "Every ending makes room for a new beginning."
+      ],
+      "dailyDirection": "Complete something. Close an unfinished chapter.",
+      "rootNumber": 9
+    },
+    {
+      "value": 11,
+      "title": "FEEL",
+      "keyword": "Emotions, love & sensitivity",
+      "meaning": "An emotionally heightened day. Pay attention to love, affection, emotional connections, vulnerability and sensitivity.",
+      "activities": [
+        "Express love and appreciation",
+        "Listen to your intuition",
+        "Deepen emotional intimacy",
+        "Honor your feelings"
+      ],
+      "cautions": [
+        "Emotional overwhelm",
+        "Projection onto others",
+        "Confusing intensity with truth"
+      ],
+      "guidance": "Your emotions are messengers. Listen without being ruled by them.",
+      "affirmations": [
+        "I honor my emotional wisdom.",
+        "My sensitivity is a strength.",
+        "Love flows through me freely."
+      ],
+      "dailyDirection": "Pay attention to your emotions and relationships.",
+      "rootNumber": 2,
+      "isMaster": true,
+      "masterInterpretation": "Emotional day / Love"
+    },
+    {
+      "value": 22,
+      "title": "BUILD",
+      "keyword": "Construction, creation & foundations",
+      "meaning": "Build something substantial. Work on long-term plans, create structures, develop projects and turn ideas into tangible results.",
+      "activities": [
+        "Start a long-term project",
+        "Create a structure or system",
+        "Plan for the future",
+        "Manifest a vision into form"
+      ],
+      "cautions": [
+        "Perfectionism delaying action",
+        "Overwhelming scope",
+        "Ego attachment to the creation"
+      ],
+      "guidance": "Great things are built brick by brick. Your vision deserves a foundation that lasts.",
+      "affirmations": [
+        "I build what lasts.",
+        "My vision becomes reality through steady action.",
+        "I create foundations for generations."
+      ],
+      "dailyDirection": "Create something that can stand the test of time.",
+      "rootNumber": 4,
+      "isMaster": true,
+      "masterInterpretation": "Build something"
+    },
+    {
+      "value": 33,
+      "title": "INFLUENCE",
+      "keyword": "Ego, influence & universal impact",
+      "meaning": "A day associated with ego, visibility, influence, authority and the impact your presence and actions have on the wider world.",
+      "activities": [
+        "Lead with integrity",
+        "Share your gifts publicly",
+        "Mentor or guide others",
+        "Take responsibility for your impact"
+      ],
+      "cautions": [
+        "Ego inflation",
+        "Seeking validation externally",
+        "Misusing influence"
+      ],
+      "guidance": "Influence is a responsibility. Lead from service, not superiority.",
+      "affirmations": [
+        "My presence makes a difference.",
+        "I use my influence wisely.",
+        "I lead by example."
+      ],
+      "dailyDirection": "Be conscious of your influence and how you affect others.",
+      "rootNumber": 6,
+      "isMaster": true,
+      "masterInterpretation": "Ego / Universal influence"
+    }
+  ],
+  "calculationRules": {
+    "reduceNumber": {
+      "description": "Repeatedly sum decimal digits until result is 1-9, 11, 22, or 33. Master numbers are never reduced further.",
+      "examples": [
+        { "input": 18, "output": 9, "steps": "1+8=9" },
+        { "input": 29, "output": 11, "steps": "2+9=11 (master, stop)" },
+        { "input": 44, "output": 8, "steps": "4+4=8" },
+        { "input": 56, "output": 11, "steps": "5+6=11 (master, stop)" },
+        { "input": 99, "output": 9, "steps": "9+9=18, 1+8=9" },
+        { "input": 38, "output": 11, "steps": "3+8=11 (master, stop)" },
+        { "input": 33, "output": 33, "steps": "33 (master, stop)" },
+        { "input": 22, "output": 22, "steps": "22 (master, stop)" }
+      ],
+      "invalidInputs": ["negative numbers", "NaN", "Infinity", "decimals", "zero final value"]
+    },
+    "dayEnergy": {
+      "formula": "reduceNumber(dayOfMonth)",
+      "description": "Input: day-of-month only (1-31). Output: 1-9, 11, 22. Cannot be 33 (max day 31).",
+      "examples": [
+        { "day": 18, "output": 9 },
+        { "day": 22, "output": 22 },
+        { "day": 29, "output": 11 },
+        { "day": 31, "output": 4 }
+      ]
+    },
+    "universalEnergy": {
+      "formula": "reduceNumber(sumDigits(day) + sumDigits(month) + sumDigits(fullYear))",
+      "description": "Sum all digits of DDMMYYYY (including leading zeros in day/month), then reduce. Uses full 4-digit year.",
+      "examples": [
+        { "date": "18/12/2026", "calculation": "1+8+1+2+2+0+2+6=22", "output": 22 },
+        { "date": "01/01/2020", "calculation": "0+1+0+1+2+0+2+0=6", "output": 6 }
+      ]
+    },
+    "lifePathNumber": {
+      "formula": "reduceNumber(sumDigits(dob.day) + sumDigits(dob.month) + sumDigits(dob.year))",
+      "description": "Sum all digits of DOB in DDMMYYYY order, then reduce. Date of birth is source of truth.",
+      "examples": [
+        { "dob": "24/08/1995", "calculation": "2+4+0+8+1+9+9+5=38→11", "output": 11 }
+      ]
+    },
+    "personalDayEnergy": {
+      "formula": "reduceNumber(universalEnergy + lifePathNumber)",
+      "description": "Add full universalEnergy + full lifePathNumber (never roots), then reduce. Master numbers preserved in addition.",
+      "examples": [
+        { "universal": 22, "lifePath": 2, "calculation": "22+2=24→6", "output": 6 },
+        { "universal": 22, "lifePath": 7, "calculation": "22+7=29→11", "output": 11 },
+        { "universal": 22, "lifePath": 11, "calculation": "22+11=33→33", "output": 33 },
+        { "universal": 11, "lifePath": 11, "calculation": "11+11=22", "output": 22 }
+      ],
+      "criticalRule": "Never replace Universal 22 with root 4 before adding. Never replace Life Path 11 with root 2. Use full master values."
+    },
+    "threeEnergiesSeparate": {
+      "rule": "Never calculate reduceNumber(dayEnergy + universalEnergy + personalDayEnergy). There is no fourth combined number.",
+      "layers": {
+        "dayEnergy": "The character of the calendar day",
+        "universalEnergy": "The broader numerical theme of the full date",
+        "personalDayEnergy": "The user's individual theme, based on Universal Energy plus Life Path"
+      }
+    }
+  },
+  "contextTemplates": {
+    "dayEnergy": "The day carries a theme of {meaning}.",
+    "universalEnergy": "The wider atmosphere is associated with {meaning}.",
+    "personalDayEnergy": "Your personal theme invites you to reflect on {meaning}."
+  },
+  "composerAlgorithm": {
+    "title": "Daily Reading for {localDate}",
+    "summary": {
+      "base": "{Day label}: {Day meaning}. {Universal label}: {Universal meaning}. {Personal label}: {Personal meaning}.",
+      "mergeSharedTheme": "If two or three share the same theme, merge: '{Label1} and {Label2} both emphasize {shared meaning}; {Label3} brings {different meaning}.'"
+    },
+    "reflectionPrompt": {
+      "rule": "Select from theme-matched pool. Always phrased as invitation ('Consider...', 'You might...', 'An opportunity to...').",
+      "examplesByNumber": {
+        "1": "What first step could you take today?",
+        "2": "What relationship could use your attention?",
+        "3": "How can you express yourself more fully?",
+        "4": "What practical task deserves your focus?",
+        "5": "What new experience are you open to?",
+        "6": "Who in your life needs your care?",
+        "7": "What would deepen your understanding?",
+        "8": "What financial decision needs clarity?",
+        "9": "What is ready to be completed?",
+        "11": "What emotional connection needs your attention?",
+        "22": "What long-term vision could you start building?",
+        "33": "How can your presence positively impact others?"
+      }
+    },
+    "affirmation": {
+      "rule": "Theme-matched positive statement. Never guarantees outcomes.",
+      "examplesByNumber": {
+        "1": "I have the courage to begin.",
+        "2": "I nurture meaningful connections.",
+        "3": "My voice matters and is heard.",
+        "4": "Steady effort builds lasting results.",
+        "5": "I welcome positive change.",
+        "6": "I create a loving home.",
+        "7": "Insight comes when I create space for it.",
+        "8": "Abundance flows through right action.",
+        "9": "I complete what I begin.",
+        "11": "My sensitivity is a strength.",
+        "22": "I build what lasts.",
+        "33": "Your influence extends further than you know."
+      }
+    },
+    "languageGuard": {
+      "neverUse": ["will", "guarantee", "predict", "must", "shall"],
+      "alwaysUse": ["may", "could", "might", "invites", "consider", "opportunity to", "you might"]
+    }
+  },
+  "conflictResolutionExamples": [
+    {
+      "scenario": { "day": 5, "universal": 4, "personal": 11 },
+      "labels": { "day": "Change", "universal": "Work", "personal": "Love" },
+      "interpretation": "A day that combines movement and change with a practical atmosphere. While responsibilities may demand attention, your personal energy places additional emphasis on love, emotional connections and sensitivity."
+    },
+    {
+      "scenario": { "day": 8, "universal": 8, "personal": 8 },
+      "labels": { "day": "Prosper", "universal": "Prosper", "personal": "Prosper" },
+      "interpretation": "All three energies align on material focus. The day, the broader atmosphere, and your personal lens all point toward money, business, and resources. This reinforcing emphasis suggests a powerful window for financial decisions and career advancement."
+    }
+  ],
+  "onboardingContent": {
+    "welcome": {
+      "title": "Welcome to ORYN",
+      "tagline": "Your Daily Numerical Compass",
+      "description": "ORYN reveals three numerical energies for each day — the Day Energy, the Universal Energy, and your Personal Energy — based on the calendar date and your date of birth."
+    },
+    "philosophy": {
+      "title": "A Lens for Reflection",
+      "text": "Numerology is a spiritual framework for self-reflection, not a scientific prediction method. ORYN offers themes and possibilities — never guarantees or commands. You always choose how to respond."
+    },
+    "threeEnergies": [
+      {
+        "name": "Day Energy",
+        "description": "The character of the calendar day itself. Based on the day of the month."
+      },
+      {
+        "name": "Universal Energy",
+        "description": "The broader numerical atmosphere of the full date. Based on every digit of today's date."
+      },
+      {
+        "name": "Personal Energy",
+        "description": "Your individual daily theme. Based on the Universal Energy plus your Life Path Number."
+      }
+    ],
+    "dateOfBirth": {
+      "title": "Your Date of Birth",
+      "description": "Used locally to calculate your Life Path Number. Never leaves your device.",
+      "validation": {
+        "noFutureDates": true,
+        "leapDayHandling": "29 February accepted; in non-leap years treated as 28 Feb or 1 Mar per user preference",
+        "minYear": 1900,
+        "maxYear": "current year"
+      }
+    },
+    "lifePathReveal": {
+      "title": "Your Life Path Number",
+      "description": "Calculated from your full date of birth. This number shapes your Personal Energy every day."
+    },
+    "reminderOptIn": {
+      "title": "Daily Reminder",
+      "description": "One optional notification at your chosen time. Default 8:00 AM. Permission can be declined — the app works fully without it.",
+      "defaultTime": "08:00"
+    },
+    "themeChoice": {
+      "title": "Choose Your Theme",
+      "description": "Select a visual theme. Default: Obsidian Gold. Change anytime in Settings.",
+      "defaultTheme": "obsidian"
+    }
+  },
+  "dashboardContent": {
+    "title": "Today's Reading",
+    "dateFormat": "EEEE, MMMM d, yyyy",
+    "energyCards": [
+      { "key": "dayEnergy", "label": "Day Energy", "icon": "calendar" },
+      { "key": "universalEnergy", "label": "Universal Energy", "icon": "globe" },
+      { "key": "personalEnergy", "label": "Personal Energy", "icon": "person" }
+    ],
+    "combinedInsight": {
+      "title": "Combined Insight",
+      "sections": ["summary", "reflectionPrompt", "affirmation"]
+    },
+    "lifePathDisplay": {
+      "label": "Life Path",
+      "format": "{number} ({title})"
+    },
+    "navigation": {
+      "energyDetail": "Tap any energy card for calculation breakdown and meaning",
+      "history": "View past readings"
+    }
+  },
+  "energyDetailContent": {
+    "sections": [
+      { "key": "energyLabel", "label": "Energy" },
+      { "key": "value", "label": "Number" },
+      { "key": "rootNotation", "label": "Root", "example": "11/2, 22/4, 33/6" },
+      { "key": "layerName", "label": "Layer" },
+      { "key": "calculationBreakdown", "label": "How It's Calculated" },
+      { "key": "canonicalMeaning", "label": "Core Meaning" },
+      { "key": "contextualMeaning", "label": "Today's Context" },
+      { "key": "reflectionPrompt", "label": "Reflection" }
+    ],
+    "personalDaySpecific": {
+      "showFormula": "Universal {universal} + Life Path {lifePath} = {sum} → {personal}",
+      "note": "Full master values used, never roots."
+    }
+  },
+  "historyContent": {
+    "emptyState": {
+      "title": "No Readings Yet",
+      "description": "Your daily readings will appear here. Come back tomorrow to see your first entry."
+    },
+    "views": ["monthlyCalendar", "chronologicalList"],
+    "snapshotNotice": "Past readings are frozen snapshots. They do not recalculate when content updates."
+  },
+  "settingsContent": {
+    "sections": [
+      {
+        "id": "profile",
+        "title": "Profile",
+        "items": [
+          { "key": "dateOfBirth", "label": "Date of Birth", "action": "edit" },
+          { "key": "lifePathNumber", "label": "Life Path Number", "readOnly": true }
+        ]
+      },
+      {
+        "id": "reminders",
+        "title": "Daily Reminder",
+        "items": [
+          { "key": "enabled", "label": "Enable Reminder", "type": "toggle" },
+          { "key": "time", "label": "Reminder Time", "type": "timePicker", "dependsOn": "enabled" },
+          { "key": "privacy", "label": "Notification Privacy", "type": "select", "options": ["reading", "generic"], "description": "Show reading content or generic reminder" }
+        ]
+      },
+      {
+        "id": "appearance",
+        "title": "Appearance",
+        "items": [
+          { "key": "theme", "label": "Theme", "type": "themeSelector" }
+        ]
+      },
+      {
+        "id": "about",
+        "title": "About",
+        "items": [
+          { "key": "methodology", "label": "Calculation Methodology" },
+          { "key": "privacy", "label": "Privacy & Data" },
+          { "key": "version", "label": "App Version", "readOnly": true }
+        ]
+      },
+      {
+        "id": "dataManagement",
+        "title": "Data Management",
+        "items": [
+          { "key": "clearHistory", "label": "Clear History", "type": "destructive", "confirmation": true },
+          { "key": "deleteProfile", "label": "Delete All Data", "type": "destructive", "confirmation": true, "description": "Removes profile, history, and settings" }
+        ]
+      }
+    ],
+    "dobChangeNotice": "Changing your date of birth recalculates your Life Path and future Personal Day readings. Past readings remain unchanged as originally saved."
+  },
+  "notificationContent": {
+    "permissionRationale": "ORYN sends one daily reminder with your reading summary. No marketing, no spam.",
+    "defaultTime": "08:00",
+    "templates": {
+      "reading": {
+        "title": "Your ORYN Reading",
+        "body": "{summary} — Tap to open"
+      },
+      "generic": {
+        "title": "Daily ORYN Reminder",
+        "body": "Your daily numerical compass is ready. Open ORYN to see today's energies."
+      }
+    },
+    "reconciliationTriggers": [
+      "appLaunch",
+      "foreground",
+      "settingsChange",
+      "profileChange",
+      "timezoneChange"
+    ],
+    "singleNotificationId": "oryn-daily-reminder",
+    "maxPending": 1
+  },
+  "themes": {
+    "obsidian": {
+      "name": "Obsidian Gold",
+      "scheme": "dark",
+      "colors": {
+        "background": "#090A0D",
+        "surface": "#14161B",
+        "surfaceElevated": "#1C1F26",
+        "textPrimary": "#F4F0E7",
+        "textSecondary": "#AAA69D",
+        "accent": "#9E875A",
+        "accentStrong": "#E8CB91",
+        "border": "#636369",
+        "danger": "#E58A83",
+        "success": "#91B99A",
+        "overlay": "rgba(0,0,0,0.6)",
+        "disabled": "#67635E",
+        "onAccent": "#090A0D"
+      }
+    },
+    "midnight": {
+      "name": "Midnight Blue",
+      "scheme": "dark",
+      "colors": {
+        "background": "#080E19",
+        "surface": "#111C2B",
+        "surfaceElevated": "#1A293B",
+        "textPrimary": "#EDF3FA",
+        "textSecondary": "#AAB8CA",
+        "accent": "#6F8FAF",
+        "accentStrong": "#C0DEFA",
+        "border": "#5D6877",
+        "danger": "#F08D91",
+        "success": "#8CC5B7",
+        "overlay": "rgba(0,0,0,0.6)",
+        "disabled": "#5A6B7D",
+        "onAccent": "#080E19"
+      }
+    },
+    "amethyst": {
+      "name": "Amethyst",
+      "scheme": "dark",
+      "colors": {
+        "background": "#100B18",
+        "surface": "#1D1428",
+        "surfaceElevated": "#291D36",
+        "textPrimary": "#F5EFFB",
+        "textSecondary": "#B9AFC5",
+        "accent": "#9C7FB9",
+        "accentStrong": "#D7B9F2",
+        "border": "#6B6176",
+        "danger": "#E995A8",
+        "success": "#9CC6B0",
+        "overlay": "rgba(0,0,0,0.6)",
+        "disabled": "#6D5F7C",
+        "onAccent": "#100B18"
+      }
+    },
+    "forest": {
+      "name": "Forest",
+      "scheme": "dark",
+      "colors": {
+        "background": "#09120F",
+        "surface": "#14211B",
+        "surfaceElevated": "#1E3026",
+        "textPrimary": "#EFF5EF",
+        "textSecondary": "#AAB9AD",
+        "accent": "#7D9273",
+        "accentStrong": "#C1D9B2",
+        "border": "#5D6D64",
+        "danger": "#E58E82",
+        "success": "#9BC49D",
+        "overlay": "rgba(0,0,0,0.6)",
+        "disabled": "#5D6D60",
+        "onAccent": "#09120F"
+      }
+    },
+    "ivory": {
+      "name": "Light Ivory",
+      "scheme": "light",
+      "colors": {
+        "background": "#F5F0E6",
+        "surface": "#FFFCF5",
+        "surfaceElevated": "#FFFFFF",
+        "textPrimary": "#211F1A",
+        "textSecondary": "#625D54",
+        "accent": "#936D39",
+        "accentStrong": "#76501F",
+        "border": "#989187",
+        "danger": "#B3433A",
+        "success": "#3F7950",
+        "overlay": "rgba(0,0,0,0.4)",
+        "disabled": "#979189",
+        "onAccent": "#FFFCF5"
+      }
+    },
+    "system": {
+      "name": "System",
+      "description": "Follows OS light/dark preference. Maps to accessible light (Ivory-based) and dark (Obsidian-based) variants.",
+      "lightScheme": "ivory",
+      "darkScheme": "obsidian"
+    }
+  },
+  "spacingScale": {
+    "xs": 4,
+    "sm": 8,
+    "md": 16,
+    "lg": 24,
+    "xl": 32,
+    "xxl": 48
+  },
+  "radiusScale": {
+    "small": 8,
+    "medium": 12,
+    "large": 16,
+    "pill": 999
+  },
+  "typography": {
+    "display": "Large title / hero text",
+    "heading": "Section headings",
+    "body": "Primary reading text",
+    "caption": "Labels, metadata, hints"
+  },
+  "accessibility": {
+    "contrastTarget": "WCAG 2.2 AA (4.5:1 normal, 3:1 large)",
+    "dynamicTypeSupport": true,
+    "reducedMotionRespected": true,
+    "screenReaderLabels": true,
+    "visibleFocusStates": true,
+    "colorNotSoleIndicator": true
+  },
+  "contentSafety": {
+    "neverPredictEvents": true,
+    "neverGuaranteeOutcomes": true,
+    "neverGiveMedicalAdvice": true,
+    "neverGiveFinancialAdvice": true,
+    "neverGiveLegalAdvice": true,
+    "neverPressureActivities": true,
+    "avoidFearBasedLanguage": true,
+    "avoidShameAndCoercion": true,
+    "masterMeaningsOverrideRoots": true,
+    "userAgencyExplicit": true
+  },
+  "validation": {
+    "dateFormat": "YYYY-MM-DD",
+    "dateKeyFormat": "YYYY-MM-DD",
+    "yearRange": { "min": 1900, "max": 2100 },
+    "leapYearValidation": true,
+    "calendarDateValidation": true
+  },
+  "databaseSchema": {
+    "userProfile": {
+      "columns": [
+        { "name": "id", "type": "INTEGER", "constraints": "PRIMARY KEY CHECK (id = 1)" },
+        { "name": "birth_date", "type": "TEXT", "constraints": "NOT NULL" },
+        { "name": "life_path_number", "type": "INTEGER", "constraints": "NOT NULL" },
+        { "name": "reminder_enabled", "type": "INTEGER", "constraints": "NOT NULL DEFAULT 0" },
+        { "name": "reminder_hour", "type": "INTEGER", "constraints": "NOT NULL DEFAULT 8" },
+        { "name": "reminder_minute", "type": "INTEGER", "constraints": "NOT NULL DEFAULT 0" },
+        { "name": "notification_privacy", "type": "TEXT", "constraints": "NOT NULL DEFAULT 'reading'" },
+        { "name": "theme", "type": "TEXT", "constraints": "NOT NULL DEFAULT 'obsidian'" },
+        { "name": "created_at", "type": "TEXT", "constraints": "NOT NULL" },
+        { "name": "updated_at", "type": "TEXT", "constraints": "NOT NULL" }
+      ]
+    },
+    "dailyHistory": {
+      "columns": [
+        { "name": "id", "type": "INTEGER", "constraints": "PRIMARY KEY AUTOINCREMENT" },
+        { "name": "local_date", "type": "TEXT", "constraints": "NOT NULL UNIQUE" },
+        { "name": "day_energy", "type": "INTEGER", "constraints": "NOT NULL" },
+        { "name": "universal_energy", "type": "INTEGER", "constraints": "NOT NULL" },
+        { "name": "personal_energy", "type": "INTEGER", "constraints": "NOT NULL" },
+        { "name": "life_path_number", "type": "INTEGER", "constraints": "NOT NULL" },
+        { "name": "result_json", "type": "TEXT", "constraints": "NOT NULL" },
+        { "name": "calculation_version", "type": "INTEGER", "constraints": "NOT NULL" },
+        { "name": "content_version", "type": "TEXT", "constraints": "NOT NULL" },
+        { "name": "calculated_at", "type": "TEXT", "constraints": "NOT NULL" }
+      ]
+    },
+    "appSettings": {
+      "columns": [
+        { "name": "key", "type": "TEXT", "constraints": "PRIMARY KEY" },
+        { "name": "value", "type": "TEXT", "constraints": "NOT NULL" },
+        { "name": "updated_at", "type": "TEXT", "constraints": "NOT NULL" }
+      ]
+    }
+  },
+  "repositoryInterfaces": {
+    "ProfileRepository": ["getProfile", "saveProfile", "updateTheme", "updateReminderSettings", "updateDateOfBirth", "clearAll"],
+    "DailyHistoryRepository": ["getReadingForDate", "saveReading", "getReadingsInRange", "getAllDates", "clearHistory", "deleteReading"],
+    "SettingsRepository": ["getSetting", "setSetting", "getAllSettings"]
+  }
+}
