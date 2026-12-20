@@ -184,7 +184,14 @@ export default function DashboardScreen() {
     const key = currentLocalKey();
     const current = stateRef.current;
     if (current.key === key) {
-      if (current.status === 'readyUnsaved') void retrySave(key, current.reading);
+      if (current.status === 'readyUnsaved') {
+        void retrySave(key, current.reading);
+      } else if (current.status === 'loading' || current.status === 'error') {
+        // The initial state is `loading` with the current key, so no key change
+        // ever occurs on first focus. Explicitly start (or retry) the load here.
+        // requestLoad's in-flight guard prevents duplicate requests.
+        void requestLoad(key);
+      }
       return;
     }
     void requestLoad(key);
